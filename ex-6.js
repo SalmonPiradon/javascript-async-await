@@ -34,10 +34,14 @@ let getJohnOrders = () => {
 
 // Start coding here
 let displayObject = async () => {
-  const profile = await getJohnProfile();
-  console.log(profile);
-  const order = await getJohnOrders();
-  console.log(order);
+  try {
+    const profile = await getJohnProfile();
+    console.log(profile);
+    const order = await getJohnOrders();
+    console.log(order);
+  } catch (error) {
+    console.log(error);
+  }
 }
 
 displayObject();
