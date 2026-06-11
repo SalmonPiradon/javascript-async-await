@@ -14,3 +14,9 @@ let getJohnProfile = () => {
   });
 };
 // Start coding here
+
+function show(item) {
+    console.log(item)
+}
+
+getJohnProfile().then(show);

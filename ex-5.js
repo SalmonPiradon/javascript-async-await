@@ -12,3 +12,14 @@ let getJohnProfile = () => {
   });
 };
 // Start coding here
+
+async function showitem() {
+  try {
+    let item = await getJohnProfile();
+    console.log(item);
+  } catch (error) {
+    console.log(error);
+  }
+}
+
+showitem();

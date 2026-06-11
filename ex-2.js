@@ -13,3 +13,15 @@ let getJohnProfile = () => {
 };
 
 // Start coding here
+
+function show(item) {
+    console.log(item);
+}
+
+function showError(error) {
+  console.log(error)
+}
+
+getJohnProfile()
+  .then(show)
+  .catch(showError);
